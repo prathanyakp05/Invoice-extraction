@@ -1,0 +1,101 @@
+{
+  "us. See you again.\nTerms and Conditions": {
+    "first_seen": "2025-12-31T10:32:21.693456",
+    "invoice_count": 2,
+    "common_patterns": {
+      "invoice_number": {
+        "XXXXXXXX": 1,
+        "XXXX########": 1
+      },
+      "date": {
+        "## Xxx ####": 2
+      },
+      "total_amount": {
+        "#,##,###.##": 2
+      }
+    },
+    "last_invoice": "2025-12-31T10:32:22.010454"
+  },
+  "DEMO - Sliced Invoices Order Number 12345\nSuite 5A-1204 Invoice Date January 25, 2016\n123 Somewhere Street\nDue Date January 31, 2016\nYour City AZ 12345\nTotal Due": {
+    "first_seen": "2025-12-31T10:32:22.149452",
+    "invoice_count": 1,
+    "common_patterns": {
+      "invoice_number": {
+        "XXX-####": 1
+      },
+      "date": {
+        "Xxxxxxx ##, ####": 1
+      },
+      "total_amount": {
+        "#.##": 1
+      }
+    },
+    "last_invoice": "2025-12-31T10:32:22.149452"
+  },
+  "Bioplex INVOICE\nwe love chemistry\n5 Rue Bader\nINVOICE": {
+    "first_seen": "2025-12-31T10:32:22.670454",
+    "invoice_count": 2,
+    "common_patterns": {
+      "invoice_number": {
+        "XXXXXX-#####": 2
+      },
+      "date": {
+        "####-##-##": 2
+      },
+      "total_amount": {
+        "####.##": 2
+      }
+    },
+    "last_invoice": "2025-12-31T10:32:23.169458"
+  },
+  "Invoice No. 1213\n16.12.2021\nTo\nLa Galerie\n4 Rue Courtois\nLille, Nord, 59000\nShip To\nSame as recipient\nInstructions\nNone\nProduct Unit Price": {
+    "first_seen": "2025-12-31T10:32:23.467454",
+    "invoice_count": 1,
+    "common_patterns": {
+      "invoice_number": {
+        "####": 1
+      },
+      "date": {
+        "####-##-##": 1
+      },
+      "total_amount": {
+        "####.##": 1
+      }
+    },
+    "last_invoice": "2025-12-31T10:32:23.467454"
+  },
+  "Date": {
+    "first_seen": "2025-12-31T10:32:23.824456",
+    "invoice_count": 2,
+    "common_patterns": {
+      "invoice_number": {
+        "#######": 1,
+        "XXXX": 1
+      },
+      "date": {
+        "####-##-##": 2
+      },
+      "total_amount": {
+        "#": 1,
+        "#.##": 1
+      }
+    },
+    "last_invoice": "2025-12-31T10:32:24.369454"
+  },
+  "Neid\n5\nGillitzerstrasse 10, Rosenheim, BY, 83022\n3\n2\n4\nDate To Ship To\ne October 12, 2021 Obacht AG Same as recipient\nHeidelberger Strasse 86\nc Bensheim, HE, 64625\ni\no\nInstructions\nv None\nn\nI Make": {
+    "first_seen": "2025-12-31T10:32:24.668453",
+    "invoice_count": 1,
+    "common_patterns": {
+      "invoice_number": {
+        "xxxxxx": 1
+      },
+      "date": {
+        "####-##-##": 1
+      },
+      "total_amount": {
+        "######": 1
+      }
+    },
+    "last_invoice": "2025-12-31T10:32:24.668453"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "training_date": "2025-12-31T10:32:24.794455",
+  "invoice_dir": "C:\\Users\\TECH\\Desktop\\InvoiceDetailsExtractor\\invoices",
+  "total_invoices_processed": 9,
+  "successful_extractions": 9,
+  "vendors_learned": 6,
+  "training_samples": 9,
+  "type_distribution": {
+    "retail": 2,
+    "service": 2,
+    "other": 5
+  },
+  "average_type_confidence": 0.375
+}
